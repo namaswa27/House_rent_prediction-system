@@ -1,0 +1,15 @@
+
+EDA KEY FINDINGS
+-----------------
+1. Rent is right-skewed: median = 15979, mean = 20856,
+   max = 65693.
+2. Size_sqft has the strongest correlation with Rent (r = 0.51).
+3. Distance to city center shows a weak negative correlation with Rent
+   (r = -0.04) -- the expected direction (rents fall
+   further from the center), but its effect is small next to size and city-tier effects.
+4. City is the single largest categorical driver of price -- median rents in Metro City A are
+   roughly 8.2x
+   those in Tier3 City F.
+5. Furnished units command a clear premium over unfurnished units of similar size.
+6. BHK and Bathroom count correlate strongly with Size_sqft (as expected) and with each other,
+   signalling potential multicollinearity to manage during modeling.

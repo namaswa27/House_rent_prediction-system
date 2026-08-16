@@ -1,0 +1,22 @@
+Raw shape: (3240, 15)
+
+Standardized 'City' text casing/whitespace.
+
+Removed 40 duplicate rows.
+
+Missing values before imputation:
+Tenant_Preferred               48
+Building_Age_Years            128
+Distance_to_City_Center_km     96
+Parking_Available              64
+dtype: int64
+
+Imputed numeric NaNs with median, categorical NaNs with mode.
+
+Rent: capped 58 outliers to [-28684, 65693] via IQR rule.
+
+Size_sqft: capped 17 outliers to [-60, 2258] via IQR rule.
+
+Dropped 152 rows with implausible rent-per-sqft ratios.
+
+Final cleaned shape: (3048, 15)

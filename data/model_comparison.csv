@@ -1,0 +1,6 @@
+,RMSE,MAE,R2
+Gradient Boosting,4373.231,2294.594,0.929
+Random Forest,4393.775,2216.397,0.928
+Decision Tree,4948.215,2729.408,0.909
+Linear Regression,6673.901,4645.504,0.834
+Ridge Regression,6671.736,4642.279,0.834
