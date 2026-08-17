@@ -47,17 +47,17 @@ house_rent_project/
 ## How to Run
 
 ```bash
-# 1. Install dependencies
+ 1. Install dependencies
 pip install pandas numpy scikit-learn matplotlib seaborn joblib streamlit
 
-# 2. Reproduce the pipeline end to end
+ 2. Reproduce the pipeline end to end
 python scripts/01_generate_data.py
 python scripts/02_cleaning.py
 python scripts/03_eda.py
 python scripts/04_feature_engineering.py
 python scripts/05_modeling.py
 
-# 3. Launch the deployment demo
+ 3. Launch the deployment demo
 cd app
 streamlit run app.py
 ```
@@ -98,7 +98,11 @@ an instant rent estimate. It can be hosted for free on **Streamlit Community
 Cloud**, **Hugging Face Spaces**, or **Render**.
 
 ## Team
-_Add your group members' names and roles here before submission._
+Emmanuel  Okoth CS/MG/3350/09/22, 
+Cleopas Namaswa CS/MK/1117/09/23, 
+Ignatious Campell CS/MK/1423/09/23, 
+Nahason Ombaso CS/MK/1727/09/23, 
+Malton Naini CS/M/0377/01/24
 
 ## License
 Educational project — AI Mini Group Project.
