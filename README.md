@@ -1,9 +1,9 @@
-# 🏠 House Rent Prediction — AI Mini-Project
+House Rent Prediction — AI Mini-Project
 
 Predicting monthly rental prices of residential properties from listing
 attributes (size, location, furnishing, etc.) using supervised regression.
 
-## Problem Statement
+Problem Statement
 Renters and landlords both struggle to judge whether a listed rent is fair
 for a given property. This project builds a regression model that estimates
 a property's expected monthly rent from its attributes, giving both sides a
